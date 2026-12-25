@@ -2,8 +2,8 @@
 
 A full-stack bookstore inventory and ordering REST API built with **Node.js**, **Express.js**, and **MySQL** (`mysql2`). It moves core inventory logic into the database using a stored procedure (`place_order`), a stored function (`order_count`), and triggers that automatically deduct stock on purchase, block overselling (`SQLSTATE '45000'` → `409`), and restore stock when an order is cancelled. It also supports JSON metadata filtering (`attributes`) and includes a lightweight web console to inspect live stock changes and API responses.
 
-![Book API Books Table](docs/ui-books.png)
-![Book API Orders and Logs](docs/ui-orders-logs.png)
+<img width="1198" height="544" alt="ui-orders-logs" src="https://github.com/user-attachments/assets/54a746f6-9035-4953-be06-0a079c0bc860" />
+<img width="1283" height="512" alt="ui-books" src="https://github.com/user-attachments/assets/2c1d310f-733b-4a8f-ad3f-0f542d2360f0" />
 
 ## Tech Stack
 - **Backend:** Node.js, Express.js, `mysql2` (connection pooling), `dotenv`
